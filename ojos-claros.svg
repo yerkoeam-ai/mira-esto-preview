@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 50">
+ <g transform="translate(4.5 0) skewX(-10)" fill="#fff">
+  <ellipse cx="16" cy="25" rx="14.5" ry="22"/>
+  <ellipse cx="48" cy="25" rx="14.5" ry="22"/>
+  <g fill="#101326">
+   <ellipse cx="19" cy="26" rx="7.2" ry="12"/>
+   <ellipse cx="51" cy="26" rx="7.2" ry="12"/>
+  </g>
+  <circle cx="21" cy="20" r="2.9"/>
+  <circle cx="53" cy="20" r="2.9"/>
+ </g>
+</svg>
